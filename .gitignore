@@ -10,3 +10,4 @@ tools/local.env
 .claude/settings.local.json
 .env
 .env.*
+CLAUDE.local.md
