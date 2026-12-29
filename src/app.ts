@@ -110,6 +110,8 @@ export class ElunaApp {
   /** 自分の森がある人が届いた森にいる。何をしても、自分の森は書き換えない */
   private keepOwn = false;
   private keepTold = false;
+  /** 届いた森（自分の森は別にある）で、光を動かした回数 */
+  private guestMoves = 0;
   /** 再開で光が順に起きているあいだの、戻す先の森。途中の欠けた森を保存しないために使う */
   private entering: Record<string, number> | null = null;
   /** 入口の一言（ふれてみて）が出ているあいだ true。最初の光が起きたら、すぐ引っこめる */
@@ -457,7 +459,10 @@ export class ElunaApp {
     if (!this.guest) return;
     if (!this.keepOwn) {
       this.guest = false;
-    } else if (!this.keepTold) {
+      return;
+    }
+    this.guestMoves++;
+    if (!this.keepTold) {
       this.keepTold = true;
       this.story("あなたの森は、そのまま残っています", 5);
     }
@@ -728,8 +733,9 @@ export class ElunaApp {
       // 満ちたあとには「引く」遊びがあることを、一度だけ伝える
       if (!this.sleptSinceFull && this.tip("less", 1)) return;
     }
-    // 届いた森で作ったものは、閉じると残らない。残し方を一度だけ伝える
-    if (this.guest && this.keepOwn && this.keepTold && this.tip("keep", 1)) return;
+    // 届いた森で作ったものは、閉じると残らない。残し方を一度だけ伝える。
+    // 聴きはじめたところでは早いので、いくつか動かして自分の形になってから
+    if (this.guest && this.keepOwn && this.keepTold && this.guestMoves >= 3 && this.tip("keep", 1)) return;
     // 自分で 1 つまで減らした人には言わない（減らしたのは、選んだ結果）
     if (n === 1 && this.maxAwake < 2 && now - this.lastAwakenAt > 6000 && this.tip("more", 1)) return;
     if (n >= 3 && !this.did.vary && this.tip("vary")) return;

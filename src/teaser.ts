@@ -23,6 +23,10 @@ document.querySelectorAll<HTMLAnchorElement>("a.enter").forEach((a) =>
   a.addEventListener("click", () => {
     try {
       sessionStorage.setItem("eluna:from", "teaser");
+      // 森のリンクで来て、ここへ読みに来た人には、届いた森を持たせて返す
+      const link = sessionStorage.getItem("eluna:link");
+      if (link && /^#f=[a-z0-9,]+$/i.test(link)) a.href = "play/" + link;
+      sessionStorage.removeItem("eluna:link");
     } catch {
       /* 使えなくても、先でふつうのタイトルが出るだけ */
     }

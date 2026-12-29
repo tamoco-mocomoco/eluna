@@ -313,6 +313,13 @@ button {
   padding-bottom: 1px;
 }
 
+/* 見た目はそのままに、指で押せる範囲だけを広げる */
+.about::after {
+  content: "";
+  position: absolute;
+  inset: -13px -12px;
+}
+
 .about:hover {
   color: var(--mist);
 }
@@ -697,11 +704,6 @@ button {
     padding: 18px 20px 0;
   }
 
-  /* 右上の「eluna とは」と重ならないよう、見出しを左へ寄せる */
-  #help h2 {
-    text-align: left;
-  }
-
   #help .about {
     right: 20px;
   }
@@ -718,5 +720,12 @@ button {
     letter-spacing: 0.16em;
     padding-left: 16px;
     padding-right: 16px;
+  }
+}
+
+/* スマートフォンの幅では、ヘルプの見出しと右上の「eluna とは」がひと続きに読める。見出しを左へ寄せる */
+@media (max-width: 479px) {
+  #help h2 {
+    text-align: left;
   }
 }

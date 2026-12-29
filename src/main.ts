@@ -31,6 +31,20 @@ try {
 } catch {
   /* 使えなくても、ふつうのタイトルを出すだけ */
 }
+// 森のリンクで来た人が「eluna とは」で紹介ページへ行っても、届いた森を失わないよう、リンクを控える。
+// 紹介ページのボタンが、それを持って戻ってくる（src/teaser.ts）
+try {
+  sessionStorage.removeItem("eluna:link");
+} catch {
+  /* 使えなくても、困らない */
+}
+document.querySelector<HTMLAnchorElement>("#title .about")?.addEventListener("click", () => {
+  try {
+    if (forestFromHash()) sessionStorage.setItem("eluna:link", location.hash);
+  } catch {
+    /* 使えなくても、ふつうの入口に戻るだけ */
+  }
+});
 const startButtons = $("start-buttons");
 const loading = $("loading");
 type Forest = Record<string, number>;
