@@ -1,0 +1,336 @@
+{
+  "world": "lunar",
+  "title": "月の森",
+  "keyscale": "A minor",
+  "bpm": 60,
+  "roles": {
+    "moon": {
+      "label": "月",
+      "takes": [
+        {
+          "file": "moon-1.m4a",
+          "seed": 37,
+          "seconds": 55.47,
+          "root": "A",
+          "fit": 0.998,
+          "shift": 0,
+          "score": 1.058
+        },
+        {
+          "file": "moon-2.m4a",
+          "seed": 51,
+          "seconds": 55.47,
+          "root": "A",
+          "fit": 0.992,
+          "shift": 0,
+          "score": 1.052
+        },
+        {
+          "file": "moon-3.m4a",
+          "seed": 23,
+          "seconds": 55.5,
+          "root": "A",
+          "fit": 0.973,
+          "shift": 0,
+          "score": 1.033
+        },
+        {
+          "file": "moon-4.m4a",
+          "seed": 11,
+          "seconds": 55.43,
+          "root": "G",
+          "fit": 0.971,
+          "shift": 0,
+          "score": 1.013
+        }
+      ]
+    },
+    "tree": {
+      "label": "大樹",
+      "takes": [
+        {
+          "file": "tree-1.m4a",
+          "seed": 23,
+          "seconds": 55.59,
+          "root": "A",
+          "fit": 0.99,
+          "shift": 0,
+          "score": 1.05
+        },
+        {
+          "file": "tree-2.m4a",
+          "seed": 37,
+          "seconds": 55.5,
+          "root": "A",
+          "fit": 0.977,
+          "shift": 0,
+          "score": 1.037
+        },
+        {
+          "file": "tree-3.m4a",
+          "seed": 51,
+          "seconds": 55.54,
+          "root": "A",
+          "fit": 0.977,
+          "shift": 0,
+          "score": 1.037
+        },
+        {
+          "file": "tree-4.m4a",
+          "seed": 11,
+          "seconds": 55.55,
+          "root": "A",
+          "fit": 0.972,
+          "shift": 0,
+          "score": 1.032
+        }
+      ]
+    },
+    "pond": {
+      "label": "泉",
+      "takes": [
+        {
+          "file": "pond-1.m4a",
+          "seed": 105,
+          "seconds": 55.43,
+          "root": "C",
+          "fit": 0.975,
+          "shift": 0,
+          "score": 0.995
+        },
+        {
+          "file": "pond-2.m4a",
+          "seed": 37,
+          "seconds": 55.45,
+          "root": "C",
+          "fit": 0.987,
+          "shift": 0,
+          "score": 0.989
+        },
+        {
+          "file": "pond-3.m4a",
+          "seed": 51,
+          "seconds": 55.44,
+          "root": "A",
+          "fit": 0.998,
+          "shift": 0,
+          "score": 0.987
+        },
+        {
+          "file": "pond-4.m4a",
+          "seed": 99,
+          "seconds": 55.46,
+          "root": "A",
+          "fit": 0.976,
+          "shift": 0,
+          "score": 0.963
+        }
+      ]
+    },
+    "crystal": {
+      "label": "クリスタル",
+      "takes": [
+        {
+          "file": "crystal-1.m4a",
+          "seed": 88,
+          "seconds": 55.5,
+          "root": "A",
+          "fit": 0.998,
+          "shift": 0,
+          "score": 1.058
+        },
+        {
+          "file": "crystal-2.m4a",
+          "seed": 51,
+          "seconds": 54.97,
+          "root": "A",
+          "fit": 0.996,
+          "shift": 0,
+          "score": 1.056
+        },
+        {
+          "file": "crystal-3.m4a",
+          "seed": 77,
+          "seconds": 52.0,
+          "root": "A",
+          "fit": 0.994,
+          "shift": 0,
+          "score": 1.054
+        },
+        {
+          "file": "crystal-4.m4a",
+          "seed": 37,
+          "seconds": 55.46,
+          "root": "A",
+          "fit": 0.998,
+          "shift": 0,
+          "score": 1.047
+        }
+      ]
+    },
+    "flower": {
+      "label": "光る花",
+      "takes": [
+        {
+          "file": "flower-1.m4a",
+          "seed": 51,
+          "seconds": 55.0,
+          "root": "A",
+          "fit": 0.994,
+          "shift": 0,
+          "score": 1.054
+        },
+        {
+          "file": "flower-2.m4a",
+          "seed": 37,
+          "seconds": 55.47,
+          "root": "A",
+          "fit": 0.983,
+          "shift": 0,
+          "score": 1.038
+        },
+        {
+          "file": "flower-3.m4a",
+          "seed": 23,
+          "seconds": 55.53,
+          "root": "A",
+          "fit": 0.986,
+          "shift": 0,
+          "score": 1.031
+        },
+        {
+          "file": "flower-4.m4a",
+          "seed": 11,
+          "seconds": 55.5,
+          "root": "C",
+          "fit": 0.979,
+          "shift": 0,
+          "score": 1.026
+        }
+      ]
+    },
+    "firefly": {
+      "label": "蛍",
+      "takes": [
+        {
+          "file": "firefly-1.m4a",
+          "seed": 105,
+          "seconds": 55.5,
+          "root": "A",
+          "fit": 0.989,
+          "shift": 0,
+          "score": 1.049
+        },
+        {
+          "file": "firefly-2.m4a",
+          "seed": 88,
+          "seconds": 55.5,
+          "root": "G",
+          "fit": 0.999,
+          "shift": 0,
+          "score": 1.041
+        },
+        {
+          "file": "firefly-3.m4a",
+          "seed": 99,
+          "seconds": 55.5,
+          "root": "G",
+          "fit": 0.984,
+          "shift": 0,
+          "score": 1.026
+        },
+        {
+          "file": "firefly-4.m4a",
+          "seed": 77,
+          "seconds": 53.5,
+          "root": "F",
+          "fit": 0.947,
+          "shift": 0,
+          "score": 0.962
+        }
+      ]
+    },
+    "spirit": {
+      "label": "精霊",
+      "takes": [
+        {
+          "file": "spirit-1.m4a",
+          "seed": 51,
+          "seconds": 55.53,
+          "root": "A",
+          "fit": 0.987,
+          "shift": 0,
+          "score": 1.047
+        },
+        {
+          "file": "spirit-2.m4a",
+          "seed": 23,
+          "seconds": 55.56,
+          "root": "A",
+          "fit": 0.975,
+          "shift": 0,
+          "score": 1.035
+        },
+        {
+          "file": "spirit-3.m4a",
+          "seed": 37,
+          "seconds": 55.53,
+          "root": "G",
+          "fit": 0.99,
+          "shift": 0,
+          "score": 1.032
+        },
+        {
+          "file": "spirit-4.m4a",
+          "seed": 11,
+          "seconds": 54.54,
+          "root": "G",
+          "fit": 0.977,
+          "shift": 0,
+          "score": 1.019
+        }
+      ]
+    },
+    "wind": {
+      "label": "風",
+      "takes": [
+        {
+          "file": "wind-1.m4a",
+          "seed": 88,
+          "seconds": 55.46,
+          "root": "A",
+          "fit": 0.996,
+          "shift": 0,
+          "score": 1.056
+        },
+        {
+          "file": "wind-2.m4a",
+          "seed": 11,
+          "seconds": 45.98,
+          "root": "C",
+          "fit": 0.97,
+          "shift": 0,
+          "score": 1.03
+        },
+        {
+          "file": "wind-3.m4a",
+          "seed": 37,
+          "seconds": 55.4,
+          "root": "A",
+          "fit": 0.954,
+          "shift": 0,
+          "score": 1.008
+        },
+        {
+          "file": "wind-4.m4a",
+          "seed": 23,
+          "seconds": 55.5,
+          "root": "A",
+          "fit": 0.944,
+          "shift": 0,
+          "score": 1.004
+        }
+      ]
+    }
+  }
+}

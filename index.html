@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#05060f" />
+    <title>eluna — 触れるたび、世界が音楽になる。</title>
+    <meta
+      name="description"
+      content="夜の森に眠る光にふれると、ひとつずつ音が重なっていく。eluna は、ブラウザでそのまま遊べる、静かな音楽の森です。"
+    />
+    <!-- 共有したときのカード。絵と URL は https:// から書く決まりなので、置き場所を変えたら書き換える（README 参照） -->
+    <link rel="canonical" href="https://tamoco-mocomoco.github.io/eluna/" />
+    <meta property="og:url" content="https://tamoco-mocomoco.github.io/eluna/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="eluna" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:title" content="eluna — 触れるたび、世界が音楽になる。" />
+    <meta
+      property="og:description"
+      content="夜の森に眠る光にふれると、ひとつずつ音が重なっていく。ブラウザでそのまま遊べる、静かな音楽の森。"
+    />
+    <meta property="og:image" content="https://tamoco-mocomoco.github.io/eluna/img/teaser/awake-wide.jpg" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="光が目を覚ました夜の森。月、大樹、光る花、鹿の姿の精霊。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307091a'/%3E%3Cpath d='M41 12a22 22 0 1 0 11 31A18 18 0 0 1 41 12z' fill='%23ffe9b8'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // 以前の形の森のリンク（/#f=…）で来た人は、そのまま森へ案内する
+      if (location.hash.indexOf("#f=") === 0) location.replace("play/" + location.hash);
+      var root = document.documentElement;
+      root.classList.add("js");
+      // 前に来て、森を残している人には、入口の言葉を変える（表示の前に決めるので、ちらつかない）
+      try {
+        var saved = JSON.parse(localStorage.getItem("eluna:lunar") || "null");
+        if (saved && saved.awake && Object.keys(saved.awake).length) root.classList.add("back");
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/src/teaser.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" srcset="/img/teaser/sleeping-tall.jpg" />
+          <img src="/img/teaser/sleeping-wide.jpg" alt="" />
+        </picture>
+        <picture class="awake">
+          <source media="(max-aspect-ratio: 4/5)" srcset="/img/teaser/awake-tall.jpg" />
+          <img src="/img/teaser/awake-wide.jpg" alt="" />
+        </picture>
+      </div>
+      <div class="hero-inner">
+        <svg class="crescent" viewBox="0 0 64 64" aria-hidden="true"><path d="M41 12a22 22 0 1 0 11 31A18 18 0 0 1 41 12z" /></svg>
+        <h1>eluna</h1>
+        <p class="tagline">触れるたび、世界が音楽になる。</p>
+        <p class="lead">夜の森の光にふれて、<wbr />音を重ねていく。<wbr />静かな音楽の森です。</p>
+        <a class="enter" href="play/"><span class="first">森をたずねる</span><span class="again">森へ戻る</span></a>
+        <p class="note">
+          <span class="first">ブラウザで、そのまま。</span><span class="first">音が出ます。</span>
+          <span class="again">前回の森が、残っています。</span>
+        </p>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="つづきを読む">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6" /></svg>
+      </a>
+    </header>
+
+    <main>
+      <section id="about" class="about reveal">
+        <h2>夜の森に、<wbr />光が眠っています</h2>
+        <p>
+          月、大樹、風鈴、光る花。<br />
+          眠っている光に<wbr />ふれると<wbr />目を覚まし、<wbr />ひとつずつ、<wbr />音が重なっていきます。
+        </p>
+        <p>
+          どの光を、<wbr />どの順で起こすかは、<wbr />あなたしだい。<br />
+          決まった正解も、<wbr />終わりもありません。<wbr />その夜だけの音楽が、<wbr />ゆっくり育ちます。
+        </p>
+      </section>
+
+      <section class="lights reveal" aria-labelledby="lights-title">
+        <h2 id="lights-title">森の光</h2>
+        <ul>
+          <li><img src="/img/lunar/moon.jpg" alt="" loading="lazy" /><span>月</span></li>
+          <li><img src="/img/lunar/tree.jpg" alt="" loading="lazy" /><span>大樹</span></li>
+          <li><img src="/img/lunar/wind.jpg" alt="" loading="lazy" /><span>風鈴</span></li>
+          <li><img src="/img/lunar/flower.jpg" alt="" loading="lazy" /><span>光る花</span></li>
+          <li><img src="/img/lunar/crystal.jpg" alt="" loading="lazy" /><span>クリスタル</span></li>
+          <li><img src="/img/lunar/mushroom.jpg" alt="" loading="lazy" /><span>きのこ</span></li>
+        </ul>
+        <p class="more">
+          ほかにも、<wbr />星座、蛍、泉、ルーン石。<br />
+          音が重なると、<wbr />隠れていたものが<wbr />姿を見せます。
+        </p>
+      </section>
+
+      <section class="how reveal" aria-labelledby="how-title">
+        <h2 id="how-title">あそびかた</h2>
+        <ol>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" class="fill" /><circle cx="24" cy="24" r="12" /><circle cx="24" cy="24" r="19" class="faint" /></svg>
+            <h3>ふれる</h3>
+            <p>眠っている光が<wbr />目を覚まし、<wbr />その音が<wbr />重なります。</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="24" r="4" class="fill" /><path d="M20 24h18" /><path d="M32 18l6 6-6 6" /></svg>
+            <h3>すべらせる</h3>
+            <p>起きた光の上で<wbr />指をすべらせると、<wbr />音の表情が<wbr />変わります。</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="5" class="fill" /><path d="M24 7a17 17 0 1 1-14.7 8.5" /></svg>
+            <h3>長押し</h3>
+            <p>光を眠りに戻します。<wbr />少ない光の夜も、<wbr />また別の音楽です。</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 32c8-16 14 8 22-6s10-8 14-12" /><circle cx="42" cy="14" r="2.5" class="fill" /></svg>
+            <h3>なぞる</h3>
+            <p>何もない場所も<wbr />楽器です。<wbr />光の軌跡が、<wbr />ハープのように<wbr />鳴ります。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="more-ways reveal" aria-labelledby="ways-title">
+        <h2 id="ways-title">森のたのしみ</h2>
+        <dl>
+          <div>
+            <dt>響きあい</dt>
+            <dd>相性のよい光を<wbr />続けて起こすと、<wbr />ふたつが<wbr />呼びあいます。</dd>
+          </div>
+          <div>
+            <dt>おまかせ</dt>
+            <dd>森が、<wbr />ひとりでに奏でます。<wbr />聴くだけの夜に。</dd>
+          </div>
+        </dl>
+        <p class="keeps">
+          森は、<wbr />この端末が覚えています。<wbr />次に来たとき、<wbr />あの夜のまま。
+        </p>
+        <p class="keeps">
+          気に入った夜は、<wbr />録音して残せます。<wbr />森は、<wbr />リンクひとつで<wbr />誰かに渡せます。
+        </p>
+      </section>
+
+      <section class="sound reveal" aria-labelledby="sound-title">
+        <h2 id="sound-title">音と絵について</h2>
+        <p>
+          音は、<wbr />この森のために<wbr />AIで生成した<wbr />アンビエントの素材と、<wbr />ふれた瞬間に<wbr />その場で合成する音で<wbr />できています。
+        </p>
+        <p>すべて同じ調と音階に<wbr />そろえてあるので、<wbr />どの光を重ねても、<wbr />ひとつの音楽になります。</p>
+        <p>森の絵も、<wbr />AIで生成したものを<wbr />整えて使っています。</p>
+      </section>
+
+      <section class="closing">
+        <div class="closing-art" aria-hidden="true">
+          <picture>
+            <source media="(max-aspect-ratio: 4/5)" srcset="/img/teaser/awake-tall.jpg" />
+            <img src="/img/teaser/awake-wide.jpg" alt="" loading="lazy" />
+          </picture>
+        </div>
+        <div class="closing-inner reveal">
+          <h2>今夜の森へ</h2>
+          <p>スマートフォンでも、<wbr />パソコンでも。<wbr />ブラウザで、そのまま。<wbr />登録もいりません。</p>
+          <a class="enter" href="play/"><span class="first">森をたずねる</span><span class="again">森へ戻る</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>森の記録は、<wbr />この端末の中にだけ残ります。</p>
+      <div class="sig">
+        <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M41 12a22 22 0 1 0 11 31A18 18 0 0 1 41 12z" /></svg>
+        <span>eluna</span>
+      </div>
+      <a class="source" href="https://github.com/tamoco-mocomoco/eluna" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+
+    <script type="module" src="/src/teaser.ts"></script>
+  </body>
+</html>
